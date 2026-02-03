@@ -1,0 +1,75 @@
+---
+/* Header estático, sin props por ahora */
+---
+<header>
+  <!-- Barra de anuncio -->
+  <div class="announcement-bar">
+    <div class="container">
+      <span class="announce-icon">🚚</span>
+      <span class="announce-text">Envíos GRATIS para compras superiores a $400.000 COP</span>
+      <div style="margin-left:auto;font-size:13px;color:var(--muted)">Atención al cliente: <a href="tel:+5710000000">(+57) 1 000 0000</a></div>
+    </div>
+  </div>
+
+  <!-- Header principal -->
+  <div class="header-main container">
+    <div class="logo-left">
+      <a href="/" class="brand" aria-label="Nariz de Margarita - inicio">
+        <img src="/images/logo_transparente.png" alt="Nariz de Margarita" class="brand-img" />
+      </a>
+    </div>
+
+    <div class="search-center">
+      <form class="header-search" role="search" aria-label="Buscar productos">
+        <input type="search" placeholder="¿Qué perfume buscas? Ej. Jazmín, Vainilla..." aria-label="Buscar" />
+        <button type="submit" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+      </form>
+    </div>
+
+    <div class="header-icons">
+      <button class="icon-btn user-btn" id="userBtn" title="Cuenta">
+        <i class="fa-regular fa-user"></i>
+      </button>
+
+      <button class="icon-btn" title="Lista de deseos">
+        <i class="fa-regular fa-heart"></i>
+      </button>
+
+      <button class="icon-btn cart" id="cartBtn" aria-label="Carrito" title="Carrito">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 6h15l-1.5 9h-11z"></path>
+          <circle cx="10" cy="20" r="1.5"></circle>
+          <circle cx="18" cy="20" r="1.5"></circle>
+        </svg>
+        <span class="cart-count" aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Navegación secundaria -->
+  <div class="secondary-nav">
+    <div class="container nav-row">
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="/">Inicio</a>
+
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-btn">Jardín de Aromas <i class="fa-solid fa-chevron-up"></i></button>
+          <div class="nav-dropdown-menu">
+            <a href="/pages/femeninas">Femeninas</a>
+            <a href="/pages/masculinas">Masculinas</a>
+            <a href="/pages/unisex">Unisex</a>
+            <a href="/pages/niños">Niños</a>
+          </div>
+        </div>
+
+        <a href="/pages/kits">Kits</a>
+        <a href="/pages/ofertas">Ofertas</a>
+        <a href="/pages/novedades">Novedades</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="/mayorista" class="btn-cta">Hazte mayorista →</a>
+      </div>
+    </div>
+  </div>
+</header>

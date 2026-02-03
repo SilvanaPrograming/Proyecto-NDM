@@ -1,0 +1,29 @@
+---
+const products = [
+  { id: 'p1', name: 'Perfume Rosa d’Or', price: '120.000 COP', img: '/images/prod1.jpg' },
+  { id: 'p2', name: 'Esencia Nocturna', price: '95.000 COP', img: '/images/prod2.jpg' },
+  { id: 'p3', name: 'Vainilla Suave', price: '78.000 COP', img: '/images/prod3.jpg' },
+  { id: 'p4', name: 'Cítrico Fresco', price: '65.000 COP', img: '/images/prod4.jpg' }
+];
+---
+
+<section class="product-grid container" aria-label="Productos destacados">
+  <div class="grid-head">
+    <h3 class="section-title">Productos destacados</h3>
+    <a class="view-all" href="/pages/catalogo">Ver todo →</a>
+  </div>
+  <div class="grid">
+    {products.map(p => (
+      <article class="product">
+        <a href={`/products/${p.id}`} class="prod-link">
+          <div class="prod-image" style={`background-image:url('${p.img}')`} role="img" aria-label={p.name}></div>
+          <h4 class="prod-name">{p.name}</h4>
+          <div class="prod-meta">
+            <span class="price">{p.price}</span>
+            <button class="add-btn" aria-label={`Agregar ${p.name} al carrito`}>Añadir</button>
+          </div>
+        </a>
+      </article>
+    ))}
+  </div>
+</section>
