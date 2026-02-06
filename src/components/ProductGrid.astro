@@ -1,10 +1,9 @@
 ---
-const products = [
-  { id: 'p1', name: 'Perfume Rosa d’Or', price: '120.000 COP', img: '/images/prod1.jpg' },
-  { id: 'p2', name: 'Esencia Nocturna', price: '95.000 COP', img: '/images/prod2.jpg' },
-  { id: 'p3', name: 'Vainilla Suave', price: '78.000 COP', img: '/images/prod3.jpg' },
-  { id: 'p4', name: 'Cítrico Fresco', price: '65.000 COP', img: '/images/prod4.jpg' }
-];
+import { ProductService } from "../services/products";
+import type { Product } from "../interfaces/product";
+
+const productService = new ProductService();
+const products: Product[] = await productService.getProducts();
 ---
 
 <section class="product-grid container" aria-label="Productos destacados">
@@ -16,7 +15,7 @@ const products = [
     {products.map(p => (
       <article class="product">
         <a href={`/products/${p.id}`} class="prod-link">
-          <div class="prod-image" style={`background-image:url('${p.img}')`} role="img" aria-label={p.name}></div>
+          <div class="prod-image" style={`background-image:url('${p.imageUrl}')`} role="img" aria-label={p.name}></div>
           <h4 class="prod-name">{p.name}</h4>
           <div class="prod-meta">
             <span class="price">{p.price}</span>
